@@ -1,6 +1,6 @@
 # Time Over Scope: a free Mac timer for work sessions and meetings
 
-**Know when you’ll finish, before you start.** You plan the steps and a buffer. When a step runs long, the extra minutes come out of the buffer first, then out of the steps still ahead. The session does not get longer.
+**Know when you’ll finish, before you start.** You plan the steps and a buffer. When a step runs long, the extra minutes come out of the buffer first, then out of the steps still ahead. Running long does not add time.
 
 Example: intro 5 minutes, demo 15, Q&A 10, buffer 5, so you end at 10:35. The demo runs 3 minutes over: the buffer drops to 2 and you still end at 10:35. The demo runs 8 minutes over: the buffer is gone and the 3 extra minutes come out of Q&A, which drops from 10 to 7. You see each change on screen as it happens.
 
@@ -14,21 +14,23 @@ Reading on your phone? AirDrop or message yourself the link `timeoverscope.com` 
 
 ## Meetings, classes and presentations
 
-The timer floats in a corner of your screen and never takes focus from the app you work in. No notification banners. A chime marks the end of each step; pick the sound or turn it off.
+The timer floats in a corner of your screen. While it runs, it never takes focus from the app you work in, and shows no notification banners. You can turn on a chime for any step and pick its sound.
 
 If you share your **whole screen** on Zoom or Google Meet, people see what is on it, the timer included: the step name and the time left. To keep the timer to yourself, share a single window. In a workshop or class, put it on the big screen.
 
 ## How it works
 
 - **A plan:** press ⌥⌘P, add steps and a buffer (up to 8 hours), and see your finish time before you press Start.
-- **Just a timer:** press ⌥⌘T. Both shortcuts work from any app.
+- **Just a timer:** press ⌥⌘T, set the minutes and press Enter. Both shortcuts work from any app while Time Over Scope is running.
 - **Three views:** Card (⌘1), Steps (⌘2), and Mini (⌘3), a small pill for full-screen work and presenting.
-- **When time is up,** it turns red and waits for you.
-- **Calendar, off unless you link it:** once linked, the app opens itself when an event begins. Event names stay on your Mac.
+- **When time is up** (no step time or buffer left to cover it), it turns red and plays a short alert every 30 seconds, for up to 10 minutes. You can mute it in Settings. Left alone for an hour, it closes the session.
+- **Calendar, off unless you link it:** once linked, the app opens itself and takes keyboard focus when an event begins. Event names stay on your Mac.
 
 ## Privacy
 
-Usage counts are **on by default**, and the app says so when it first opens: they are how one person can tell whether the app helps anyone. A count is sent when, for example, a session starts or finishes. It carries a random install number (not tied to you), the app version, the date and time, and which download link you used. Never your goals, step names, event names or email. Turn it off in the app menu › **Share Anonymous Usage**. Full list: [Privacy](https://timeoverscope.com/tos/privacy/).
+Usage counts are **on by default**, and the app says so when it first opens: they are how one person can tell whether the app helps anyone. A count is sent when, for example, a session starts or finishes. It carries a random install number (not tied to you, unless you send feedback, which carries the same number), the app version, the date and time, and which download link you used. From version 2.0.4, counts also say how a session ended and what share of the planned time ran. Never your goals, step names, event names or email. Turn it off in the app menu › **Share Anonymous Usage**. Full list: [Privacy](https://timeoverscope.com/tos/privacy/).
+
+The app also checks for new versions and downloads them from our own server, paratheus.ai.
 
 ## Who makes it
 
